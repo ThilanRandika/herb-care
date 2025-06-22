@@ -46,3 +46,5 @@
 /BACKEND/yarn-debug.log*
 /BACKEND/yarn-error.log*
 
+config.bat
+node_modules
